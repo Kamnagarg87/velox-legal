@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velox Launcher — Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark light; --bg: #0b1412; --card: #12201c; --border: #233831; --text: #eef4f1; --muted: #b0c2ba; --accent: #38c296; }
+    @media (prefers-color-scheme: light) { :root { --bg: #f6faf8; --card: #ffffff; --border: #d9e6e0; --text: #101b17; --muted: #4a5f56; --accent: #0f8c64; } }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 720px; margin: 0 auto; padding: 36px 20px 64px; }
+    h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; margin-bottom: 14px; }
+    h2 { font-size: 16px; margin: 0 0 8px; color: var(--accent); }
+    p, li { font-size: 14.5px; color: var(--muted); margin: 0 0 8px; }
+    ul { padding-left: 18px; margin: 6px 0 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Velox Launcher — Privacy Policy</h1>
+    <p class="meta">Effective date: December 21, 2026 &middot; Package: <code>com.velox.launcher</code></p>
+
+    <section>
+      <h2>On-device first &middot; Zero ads</h2>
+      <p>Velox Launcher and Velox AI Keyboard contain no advertising SDKs, no third-party analytics, and no developer-operated cloud database. Your Home layout, favorites, Pop-Up Groups, and Quick Notes remain stored locally on your device.</p>
+    </section>
+
+    <section>
+      <h2>Permissions &amp; how data is handled</h2>
+      <ul>
+        <li><strong>Installed apps (<code>QUERY_ALL_PACKAGES</code>):</strong> Used strictly to list, organize, group, and search installed apps as your default Home launcher.</li>
+        <li><strong>Notification Access (optional):</strong> Read strictly in transient memory (RAM) to power the Live Strip, app badges, inline replies, and Quiet Filter. Notification titles and message bodies are never saved to disk or transmitted.</li>
+        <li><strong>Calendar (optional):</strong> Read locally on your device for your agenda peek and Calendar Busy context rules.</li>
+        <li><strong>Approximate Location (optional):</strong> When Live Weather is enabled, coarse coordinates are sent over HTTPS to Open-Meteo solely to retrieve current weather and sunrise/sunset times. If location permission is not granted while Live Weather is active, an ephemeral IP-based city lookup (GeoJS over HTTPS) is used. Location is never used for ads, tracking, or background monitoring.</li>
+        <li><strong>Velox AI Keyboard (optional):</strong> Typing predictions, Smart Compose, and text rewriting run on-device. Learned words and phrases are stored locally in <code>velox_ime_prefs.xml</code>, excluded from cloud backups and device transfers, and never sent to Velox servers.</li>
+        <li><strong>On-device AI diagnostics:</strong> Optional on-device AI assistance uses Google ML Kit (<code>genai-prompt</code>), which may transmit anonymous technical diagnostics under Google Play Services terms.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Encryption in transit</h2>
+      <p>All optional network requests use HTTPS exclusively (<code>cleartextTrafficPermitted="false"</code>).</p>
+    </section>
+
+    <section>
+      <h2>Subscriptions &amp; billing</h2>
+      <p>Velox Pro subscriptions and purchases are processed directly by Google Play Billing. We do not receive or store payment card details. You may manage or cancel your subscription anytime in Google Play Subscriptions.</p>
+    </section>
+
+    <section>
+      <h2>Your data controls &amp; deletion</h2>
+      <ul>
+        <li>Clear learned keyboard words anytime in <strong>Settings &rarr; About &amp; privacy &rarr; Clear learned keyboard words</strong>.</li>
+        <li>Exported JSON backups are saved only to a location you choose and exclude notification content and billing tokens.</li>
+        <li>Uninstalling Velox deletes all locally stored app data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>For privacy questions, contact the developer through the support email listed on the Google Play Store listing for Velox Launcher.</p>
+    </section>
+  </main>
+</body>
+</html>
