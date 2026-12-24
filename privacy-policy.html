@@ -21,7 +21,7 @@
 <body>
   <main>
     <h1>Velox Launcher — Privacy Policy</h1>
-    <p class="meta">Effective date: December 21, 2026 &middot; Package: <code>com.velox.launcher</code></p>
+    <p class="meta">Effective date: December 24, 2026 &middot; Package: <code>com.velox.launcher</code></p>
 
     <section>
       <h2>On-device first &middot; Zero ads</h2>
@@ -35,7 +35,10 @@
         <li><strong>Notification Access (optional):</strong> Read strictly in transient memory (RAM) to power the Live Strip, app badges, inline replies, and Quiet Filter. Notification titles and message bodies are never saved to disk or transmitted.</li>
         <li><strong>Calendar (optional):</strong> Read locally on your device for your agenda peek and Calendar Busy context rules.</li>
         <li><strong>Approximate Location (optional):</strong> When Live Weather is enabled, coarse coordinates are sent over HTTPS to Open-Meteo solely to retrieve current weather and sunrise/sunset times. If location permission is not granted while Live Weather is active, an ephemeral IP-based city lookup (GeoJS over HTTPS) is used. Location is never used for ads, tracking, or background monitoring.</li>
-        <li><strong>Velox AI Keyboard (optional):</strong> Typing predictions, Smart Compose, and text rewriting run on-device. Learned words and phrases are stored locally in <code>velox_ime_prefs.xml</code>, excluded from cloud backups and device transfers, and never sent to Velox servers.</li>
+        <li><strong>Microphone (optional, <code>RECORD_AUDIO</code>):</strong> Used on-demand only when you tap the mic key in Velox AI Keyboard to convert speech to text via Android's <code>SpeechRecognizer</code>. Audio is never recorded, stored, or uploaded by Velox.</li>
+        <li><strong>Wallpaper (optional, <code>SET_WALLPAPER</code>):</strong> Used when you choose to apply a Studio theme's 8K artwork to your Home and Lock Screen wallpaper.</li>
+        <li><strong>Biometric / Device Lock (optional, <code>USE_BIOMETRIC</code>):</strong> Used locally via Android's <code>BiometricPrompt</code> to lock your Hidden Apps vault. Biometric credentials never leave Android hardware.</li>
+        <li><strong>Velox AI Keyboard (optional):</strong> Typing predictions, Smart Compose, text rewriting, and a local 20-item clipboard history run on-device. Learned words and clipboard history are stored locally in <code>velox_ime_prefs.xml</code>, automatically skip Android-flagged sensitive/password clips, are excluded from cloud backups and device transfers, and never sent to Velox servers.</li>
         <li><strong>On-device AI diagnostics:</strong> Optional on-device AI assistance uses Google ML Kit (<code>genai-prompt</code>), which may transmit anonymous technical diagnostics under Google Play Services terms.</li>
       </ul>
     </section>
